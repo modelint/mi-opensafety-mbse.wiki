@@ -13,8 +13,6 @@ Since there can exist, at most one instance of Ego Vehicle, it stands to reason 
 
 Whether or not it is legally and physically possible to cross the Lane Division. This is based on the current Division Transition to the front inside of the Ego Vehicle. True if Soft Division and Soft Division.Passing ok is True, otherwise, false.
 
-(See [ego subsystem workbook](https://github.com/ToyotaResearchInstitute/opensafety-mbse/blob/main/vehicle-guidance-domain/ego-subsystem/egoVehicle-subsystem-workbook.pdf) for derivation formula.
-
 **Type:** Boolean
 
 Outer division traversable (derived)
