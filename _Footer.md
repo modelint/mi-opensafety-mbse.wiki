@@ -1,1 +1,1 @@
-Copyright (c) 2025 Leon Starr / MIT Open Source License
+Copyright © 2020, 2025 Leon Starr / MIT Open Source License
