@@ -10,7 +10,7 @@ We also see run-time dependencies on supporting domains represented as interacti
 
 We have the following kinds of interactions in our models:
 
-1) [Signal/event exchanged between two state machine instances within the same domain (asynchronous)](https://github.com/modelint/mi-opensafety-mbse/wiki/opensafety-mbse/wiki/State-model-interactions)
+1) [Signal/event exchanged between two state machine instances within the same domain (asynchronous)](https://github.com/modelint/mi-opensafety-mbse/wiki/State-model-interactions)
 2) [Class method invocation on an instance of a class (synchronous)](https://github.com/modelint/mi-opensafety-mbse/wiki/Class-method-interactions)
 3) External entity operation (asynchronous or synchronous)
 4) Domain operation (synchronous)
