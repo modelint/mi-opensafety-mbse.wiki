@@ -1,18 +1,18 @@
 Here is a guide to the content for our initial open source release.
 
-At the top level we have the [Vehicle Guidance domain](https://github.com/modelint/mi-opensafety-mbse/wiki//The-Vehicle-Guidance-Domain)
+At the top level we have the [Vehicle Guidance domain](https://github.com/modelint/mi-opensafety-mbse/wiki/The-Vehicle-Guidance-Domain)
 
 This domain is composed of a set of connected subsystems. Each of these subsystems at the same level of abstraction, but covers different aspects of the driving environment. So far only two subsystems are available with more to be released in the coming weeks and months. As some of these subsystems increase in size we may refactor them for easier management.
 
 ## Released Subsystems
 
-### [Road Subsystem](https://github.com/modelint/mi-opensafety-mbse/wiki//Road-Subsystem-Overview)
+### [Road Subsystem](https://github.com/modelint/mi-opensafety-mbse/wiki/Road-Subsystem-Overview)
 
 This subsystem focuses on fundamental aspects of the road such as lane structure, lane types, legal traffic flow patterns and, most importantly, the definition of the term 'road' itself.
 
 It consists of a single class model consisting of a diagram and a set of associated model descriptions.
 
-### [Ego Subsystem](https://github.com/modelint/mi-opensafety-mbse/wiki//Ego-Subsystem-Overview)
+### [Ego Subsystem](https://github.com/modelint/mi-opensafety-mbse/wiki/Ego-Subsystem-Overview)
 
 When the Ego Vehicle performs a high level maneuver, such as a lane change or an intersection approach (or even both simultaneously) it develops relationships with key elements in the immediate driving environment. In the case of a lane change, these elements are defined in the Road Subsystem above. These relationships persist until the maneuver completes in success or failure. Those relationships and their behavior is modeled here.
 
