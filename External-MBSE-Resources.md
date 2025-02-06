@@ -23,7 +23,7 @@ Here are some of the open source tools we use to generate diagrams and code.
 
 [Micca and other code gen tools maintained by Andrew Mangogna](https://repos.modelrealization.com/cgi-bin/fossil/mrtools/home)
 
-[Flatland diagram generator](https://github.com/modelint/flatland-model-diagram-editor)
+[Flatland diagram generator](https://github.com/modelint/flatland)
 
 
 
