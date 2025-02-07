@@ -48,7 +48,7 @@ Subsystem range: 150-199 (for numbering relationships on class diagram)
 
 ### Class Collaboration Diagram
 
-The [Ego Subsystem Class Collaboration Diagram](https://github.com/ToyotaResearchInstitute/opensafety-mbse/blob/main/vehicle-guidance-domain/ego-subsystem/behavior-models/lane-change-behavior/views/lane-change-class-collaboration-diagram.pdf) shows how the driving lane change and multi lane change maneuver state models are coordinated. We characterize this particular diagram as a view rather than a model proper since it is derived from the underlying models and not used for code generation.
+The [Ego Subsystem Class Collaboration Diagram](https://github.com/modelint/mi-opensafety-mbse/blob/main/vehicle-guidance-domain/collaboration/MLM-CCD.pdf) shows how the driving lane change and multi lane change maneuver state models are coordinated. We characterize this particular diagram as a view rather than a model proper since it is derived from the underlying models and not used for code generation.
 
 Nonetheless, we find it indispensable for both planning the interactions as well as making them easier to understand at a glance. From here  you can dive deeper into the referenced state models and class methods all of which is in the Ego Subsystem Workbook. Below we link the individual state models.
 
