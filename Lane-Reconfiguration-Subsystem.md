@@ -8,7 +8,7 @@ _tri.guidance.ego.td.4 / Leon Starr / Version 1.8.5_
 
 Subsystem range: 200-249
 
-#### [Class Diagram](https://github.com/ToyotaResearchInstitute/opensafety-mbse/blob/main/vehicle-guidance-domain/lane-reconfiguration-subsystem/class-model/lane-reconfig-cd.pdf)
+#### [Class Diagram](https://github.com/modelint/mi-opensafety-mbse/blob/main/vehicle-guidance-domain/lane-reconfiguration-subsystem/lane_reconfig_xUML.pdf)
 
 ##### Class descriptions
 + [[Convergence]]
