@@ -10,9 +10,9 @@ The condition of the road surface may vary along the way, but gradual difference
 #### New condition
 This characterizes the overall quality of the road surface immediately after the Driving Lane Event.Location.
 
-**Type:** Surface Condition, See [Road Segment.Condition](https://github.com/ToyotaResearchInstitute/mbse/wiki/Road-Segment#condition) in the Road Subsystem
+**Type:** Surface Condition, See [Road Segment.Condition](https://github.com/modelint/mi-opensafety-mbse/wiki/Road-Segment#condition) in the Road Subsystem
 
 ### New pavement
 The type of pavement immediately after the Driving Lane Event.Location
 
-**Type:** Surface Material, See [Road Segment.Pavement](https://github.com/ToyotaResearchInstitute/mbse/wiki/Road-Segment#pavement) in the Road Subsystem
+**Type:** Surface Material, See [Road Segment.Pavement](https://github.com/modelint/mi-opensafety-mbse/wiki/Road-Segment#pavement) in the Road Subsystem
