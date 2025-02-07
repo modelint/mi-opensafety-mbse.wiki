@@ -26,7 +26,7 @@
 
 ### [Multi Lane Maneuver](https://github.com/modelint/mi-opensafety-mbse/blob/main/vehicle-guidance-domain/ego-subsystem/mlm.pdf)
 
-### Intersection Traversal
+### [Intersection Yielding Traversal](https://github.com/modelint/mi-opensafety-mbse/blob/main/vehicle-guidance-domain/ego-subsystem/yielding-traversal.pdf)
 ---
 
 ## Our Modeling Language
