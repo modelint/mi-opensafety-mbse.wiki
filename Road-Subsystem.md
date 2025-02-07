@@ -22,9 +22,6 @@ The following short videos describe the fundamental concepts behind the Road Sub
 1. [Modeling fundamental lane categories](https://youtu.be/749lw-DcHCw)
 1. [Modeling special usage lanes and subsystem recap](https://youtu.be/FHC8MfDdVmA)
 
-### Subsystem Workbook
-
-The [Road Subsystem Workbook](https://github.com/ToyotaResearchInstitute/opensafety-mbse/blob/main/vehicle-guidance-domain/road-subsystem/road-subsystem-workbook.pdf) is a condensation of everything currently modeled in the Road Subsystem. Most of it consists of a class model which is probably easier to reference in the wiki links below. We generate this workbook as part of our open source tool chain which is the same process by which we generate running code from the models.
 
 Since the Road Subsystem is focused on describing the semantics and policies of the road environment, you won't see any driving maneuvers or other behavior in this subsystem. See the Ego Subsystem for those dynamic elements.
 
@@ -34,7 +31,7 @@ _tri.guidance.road.td.1a / Leon Starr / Version 2.2.1 / 2021-7-23_
 
 Subsystem range: 1-49 (for numbering relationships on class diagram)
 
-#### [Class Diagram](https://github.com/ToyotaResearchInstitute/opensafety-mbse/blob/main/vehicle-guidance-domain/road-subsystem/class-model/road-subsystem-class-diagram.pdf)
+#### [Class Diagram](https://github.com/modelint/mi-opensafety-mbse/blob/main/vehicle-guidance-domain/road-subsystem/road_xUML.pdf)
 
 ##### Class descriptions
 
