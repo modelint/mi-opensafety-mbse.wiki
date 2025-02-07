@@ -25,6 +25,12 @@ If you want a deep dive into our modeling methodology (Shlaer-Mellor Executable 
 
 [Shlaer-Mellor Metamodel Wiki: Resources](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources)
 
+### Leon's YouTube Modeling Series: 
+
+Here is a course that Leon is developing an entertaining animaged series of videos that describe the reasoning behind our modeling methodology.
+
+[How to Specify Complex Software Systems](https://www.youtube.com/playlist?list=PLrmaVOiJaK_hNzy2PLxcY3WCpR-k0hjh8)
+
 ### Tooling
 
 We draw our models using an open source tool called [Flatland](https://github.com/modelint/flatland/wiki). This tool was itself designed using xUML! It is hand coded from the xUML models in Python and available at [PyPI](https://pypi.org/project/mi-flatland/) and [GitHub](https://github.com/modelint/flatland). 
