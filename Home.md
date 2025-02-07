@@ -52,5 +52,5 @@ The models are developed using Executable UML (Unified Modeling Language). It is
 
 ### Why open source?
 
-One of the reasons that we open-sourceing our modeling effort is to encourage collaboration so that we can make faster progress across the currently unmodeleled elements of the driving environment. We're starting out small, but we look forward to scaling up through community collaboration. Feel free to initiate dialog in our [discussion group](https://github.com/modelint/mi-opensafety-mbse/wiki/discussions) if you have questions, comments or wish to collaborate on some level.
+One of the reasons that we open-sourceing our modeling effort is to encourage collaboration so that we can make faster progress across the currently unmodeleled elements of the driving environment. We're starting out small, but we look forward to scaling up through community collaboration. 
 
