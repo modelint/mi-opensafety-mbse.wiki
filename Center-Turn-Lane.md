@@ -2,7 +2,7 @@ This type of Lane is designed to facilitate turns off of a city street across on
 
 When turning off of a street, vehicles can queue into the Center Turn Lane, wait for oncoming traffic to pass and then complete the turn. This may be a full left turn or, if not specifically prohibited, a u-turn.
 
-[[images/center-turn-lane-10.png]]
+[[images/road-subsystem/center-turn-lane-10.png]]
 
 Center Turn Lanes are commonly used to enter a city street. For this usage, a vehicle enters the street, crosses the opposing traffic Conduit first, waits for a gap and then enters the Forward Paired Conduit.
 
