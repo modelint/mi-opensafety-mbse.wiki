@@ -15,7 +15,9 @@ In a Mealy state machine, the activity is associated with the transition. So whe
 
 The Moore formulation results in more states while the Mealy gives you more complicated transitions. One reason that our methodology uses Moore is because the state tables are easier to manage. And we don't generate code from the diagrams anyway. We generate code from the tables.
 
-### State table
+### State tables
 The state machine diagram is useful for visualizing the core lifecycle. But when we start considering all the things that can go wrong, a table gives us a significantly more complete definition of behavior. This is because the diagram focuses on anticipated events. If we are in state A, event Y is expected and it triggers transition Q.
 
 The table, on the other hand, considers what to do with each event in each state. A transition is only one of three options in the table. The other two are: ignore (just throw out the event and remain in the same state) and can't happen (model exits leaving the model execution engine to handle the exception in some non-model specific way).
+
+Here is a [folder with a state table](https://github.com/modelint/mi-opensafety-mbse/tree/main/vehicle-guidance-domain/ego-subsystem/state-table-pdfs) for each state machine diagram.
