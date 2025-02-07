@@ -6,11 +6,11 @@ See the Ego Subsystem for models of behavior negotiating the intersection enviro
 
 ### Class Model
 
-_tri.guidance.intersection.td.5 / Leon Starr / Version 1.8.5_
+_mint.guidance.intersection.td.5 / Leon Starr / Version 1.8.5_
 
 Subsystem range: 50-99
 
-#### [Class Diagram](https://github.com/ToyotaResearchInstitute/opensafety-mbse/blob/main/vehicle-guidance-domain/intersection-subsystem/class-model/intersection-cd.pdf)
+#### [Class Diagram](https://github.com/modelint/mi-opensafety-mbse/blob/main/vehicle-guidance-domain/intersection-subsystem/intersection_xUML.pdf)
 
 ##### Class descriptions
 + [[Angular Intersection]]
