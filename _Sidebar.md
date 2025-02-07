@@ -31,8 +31,6 @@
 
 ## Our Modeling Language
 
-## [[External MBSE Resources]]
-
 ### [[Executable Models]]
 
 ### [[Platform Independent Models]]
