@@ -4,11 +4,11 @@ As the Ego Vehicle drives along, it must observe and react to Lane changes up ah
 
 ### Class Model
 
-_tri.guidance.crosswalk.td.2 / Leon Starr / Version 0.9.4_
+_mint.guidance.crosswalk.td.2 / Leon Starr / Version 0.9.4_
 
 Subsystem range: 75-99
 
-#### [Class Diagram](https://github.com/ToyotaResearchInstitute/opensafety-mbse/blob/main/vehicle-guidance-domain/crosswalk-subsystem/class-model/crosswalk-cd.pdf)
+#### [Class Diagram](https://github.com/modelint/mi-opensafety-mbse/blob/main/vehicle-guidance-domain/crosswalk-subsystem/crosswalk_xUML.pdf)
 
 ##### Class descriptions
 + [[Approached Walk Signal]]
