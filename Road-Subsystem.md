@@ -27,7 +27,7 @@ Since the Road Subsystem is focused on describing the semantics and policies of 
 
 ### Class Model
 
-_tri.guidance.road.td.1a / Leon Starr / Version 2.2.1 / 2021-7-23_
+_mint.guidance.road.td.1a / Leon Starr / Version 2.2.1 / 2021-7-23_
 
 Subsystem range: 1-49 (for numbering relationships on class diagram)
 
