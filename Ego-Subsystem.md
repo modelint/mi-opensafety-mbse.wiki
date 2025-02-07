@@ -3,7 +3,7 @@ The Ego Subsystem models both the Ego Vehicle's general context (is it on the ro
 
 #### General context
 
-How do we establish the difference between an Ego Vehicle that is on the road vs. off-road? By formalizing relationships to certain elements defined in the [Road Subsystem](https://github.com/modelint/mi-opensafety-mbse/blob/main/vehicle-guidance-domain/ego-subsystem/ego_xUML.pdf)! For example, an Ego Vehicle on a Road (relationship R150) is, by definition, an On Road Ego Vehicle. If it is in a Driving Lane (relationship R151) it is defined as a Traveling Ego Vehicle with an Active Driving Lane.
+How do we establish the difference between an Ego Vehicle that is on the road vs. off-road? By formalizing relationships to certain elements defined in the [[Road Subsystem]]! For example, an Ego Vehicle on a Road (relationship R150) is, by definition, an On Road Ego Vehicle. If it is in a Driving Lane (relationship R151) it is defined as a Traveling Ego Vehicle with an Active Driving Lane.
 
 #### High level maneuver
 
