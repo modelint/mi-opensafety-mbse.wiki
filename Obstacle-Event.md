@@ -17,4 +17,4 @@ _Modelers note (LS): Modeling of obstacle mitigation will probably unravel more 
 ### New pavement
 The type of pavement immediately after the Driving Lane Event.Location
 
-**Type:** Surface Material, See [Road Segment.Pavement](https://github.com/ToyotaResearchInstitute/mbse/wiki/Road-Segment#pavement) in the Road Subsystem
+**Type:** Surface Material, See [Road Segment.Pavement](https://github.com/modelint/mi-opensafety-mbse/wiki/Road-Segment#pavement) in the Road Subsystem
