@@ -56,19 +56,19 @@ Nonetheless, we find it indispensable for both planning the interactions as well
 
 Each state model consists of a diagram and a table capturing the lifecycle of some Ego Subsystem Class. (At this point the dynamic behavior of only two have been modeled: Driving Lane Change and Multi Lane Maneuver). In fact, the table is the complete model and it is what we use to generate code. But the diagram is useful for understanding the relevant class lifecycle.
 
-#### [Driving Lane Change State Machine Diagram](https://github.com/ToyotaResearchInstitute/opensafety-mbse/blob/main/vehicle-guidance-domain/ego-subsystem/behavior-models/lane-change-behavior/models/driving-lane-change-state-machine-diagram.pdf)
+#### [Driving Lane Change State Machine Diagram](https://github.com/modelint/mi-opensafety-mbse/blob/main/vehicle-guidance-domain/ego-subsystem/dlc.pdf)
 
-#### [Driving Lane Change State Table](https://github.com/ToyotaResearchInstitute/opensafety-mbse/blob/main/vehicle-guidance-domain/ego-subsystem/behavior-models/lane-change-behavior/models/driving-lane-change-state-table.pdf)
+#### [Driving Lane Change State Table](https://github.com/modelint/mi-opensafety-mbse/blob/main/vehicle-guidance-domain/ego-subsystem/behavior-models/dlc-smt.pdf)
 
-#### [Multi Lane Maneuver State Machine Diagram](https://github.com/ToyotaResearchInstitute/opensafety-mbse/blob/main/vehicle-guidance-domain/ego-subsystem/behavior-models/lane-change-behavior/models/multi-lane-maneuver-state-machine-diagram.pdf)
+#### [Multi Lane Maneuver State Machine Diagram](https://github.com/modelint/mi-opensafety-mbse/blob/main/vehicle-guidance-domain/ego-subsystem/mlm.pdf)
 
-#### [Multi Lane Maneuver State Table](https://github.com/ToyotaResearchInstitute/opensafety-mbse/blob/main/vehicle-guidance-domain/ego-subsystem/behavior-models/lane-change-behavior/models/multi-lane-maneuver-state-table.pdf)
+#### [Multi Lane Maneuver State Table](https://github.com/modelint/mi-opensafety-mbse/blob/main/vehicle-guidance-domain/ego-subsystem/behavior-models/mlm-smt.pdf)
 
 ### Example Scenarios as Sequence Diagrams
 
 Here we populate the Road Subsystem with a sample road/lane structure and place the Ego Vehicle within the environment. The scenario is initiated with an event that triggers a multi lane change maneuver. As time proceeds from top to bottom of each diagram, we see each state that is entered synchronized among the participating state machines.
 
-[Multi Lane Maneuver Scenarios](https://github.com/ToyotaResearchInstitute/opensafety-mbse/blob/main/vehicle-guidance-domain/ego-subsystem/behavior-models/lane-change-behavior/scenarios/multi-lane-maneuver-predictive-scenarios.pdf)
+[Multi Lane Maneuver Scenarios](https://github.com/modelint/mi-opensafety-mbse/blob/main/vehicle-guidance-domain/scenarios/multi-lane-change-sequence-diagrams.pdf)
 
 ---
 
