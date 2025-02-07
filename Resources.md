@@ -25,7 +25,7 @@ If you want a deep dive into our modeling methodology (Shlaer-Mellor Executable 
 
 [Shlaer-Mellor Metamodel Wiki: Resources](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources)
 
-### Leon's YouTube Modeling Series: 
+### Leon's YouTube Modeling Series
 
 Here is a course that Leon is developing an entertaining animaged series of videos that describe the reasoning behind our modeling methodology.
 
